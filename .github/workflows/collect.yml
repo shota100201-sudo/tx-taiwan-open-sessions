@@ -1,0 +1,71 @@
+name: Test TX collector and update verified output
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect.yml']
+  workflow_dispatch:
+  schedule:
+    # UTC. Taipei 06:47, 09:47 Tue–Sat and 17:17, 20:17 Mon–Fri.
+    - cron: '47 22 * * 1-5'
+    - cron: '47 1 * * 2-6'
+    - cron: '17 9,12 * * 1-5'
+
+concurrency:
+  group: taifex-collector
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: >-
+      github.event.repository.visibility == 'public' &&
+      !github.event.repository.fork &&
+      github.ref_type == 'branch' &&
+      github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Test the collector without network access
+        run: python3 -m unittest -v test_collect
+      - name: Validate the current TAIFEX batch
+        id: collect
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            python3 collect.py --scheduled
+          else
+            python3 collect.py
+          fi
+      - name: Keep the cooldown and any validated sessions even on a later error
+        if: ${{ !cancelled() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure') }}
+        run: |
+          python3 - <<'PY'
+          from collect import Path, load_index, check_blob
+          import subprocess
+          folder = Path("feed")
+          rows = load_index(folder)
+          paths = [".pause-until", "feed/index.json"]
+          for row in rows.values():
+              path = folder / (row["SHA"] + ".csv.gz")
+              if not path.is_file() or path.is_symlink():
+                  raise SystemExit("Invalid data file")
+              paths.append(str(path))
+          changed = subprocess.check_output(["git", "ls-files", "-om", "--exclude-standard", "--", "feed"]).decode().splitlines()
+          for row in rows.values():
+              path = folder / (row["SHA"] + ".csv.gz")
+              if str(path) in changed:
+                  check_blob(path, row, deep=True)
+          subprocess.run(["git", "add", "--pathspec-from-file=-"], input="\n".join(paths).encode(), check=True)
+          PY
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update TAIFEX TX feed or cooldown'
+            git push origin "HEAD:$GITHUB_REF"
+          fi
