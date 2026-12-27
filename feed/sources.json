@@ -1,0 +1,111 @@
+{
+  "Dataset": "https://data.gov.tw/dataset/20668",
+  "License": "https://data.gov.tw/license",
+  "Publisher": "金融監督管理委員會證券期貨局／臺灣期貨交易所",
+  "Archive": "dj8111/taiwan-stock-datalake",
+  "Transform": "OpenAPI TX 單式九欄，按交易日還原，去除空白及缺值占位符，保留逐筆順序。RawSHA 為轉檔後每日 TX 單式 CSV 的 SHA-256。",
+  "Items": [
+    {
+      "Date": "2026-12-01",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261202.parquet",
+      "ArchiveSHA256": "b9c7966accad91eddda55f50352a77ece4e5198392640bebb99d9147c7aaec54",
+      "RawSHA": "372e07a89e08651de7c65735e440dbcf49d678b76134bd717ac0a5c0f169f7ed"
+    },
+    {
+      "Date": "2026-12-02",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261203.parquet",
+      "ArchiveSHA256": "026be41563398c973dc31ae4c810ba08163291cf8492c57859850ab25683917f",
+      "RawSHA": "92fb05b49e0493493a4ba192f92cb6553d4cb1e02a566def44d5b370f64aed5b"
+    },
+    {
+      "Date": "2026-12-03",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261205.parquet",
+      "ArchiveSHA256": "d591b1eafa2e844a625f702969cc43e7944450b04861452463403ac98d8fbb5a",
+      "RawSHA": "94957eb2f922212ebb474926b218f84397bda87dee9891f0899ad4adb23680d9"
+    },
+    {
+      "Date": "2026-12-04",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/52686683a8b47c9853d2d961810ac9cce36857df/data/taifex/TimeAndSalesData/2026/20261208.parquet",
+      "ArchiveSHA256": "9ce1a051be7393d91916e598bc0a9a4a5b69af4d4142b9ede318fee7ca64556b",
+      "RawSHA": "a305c87e718543528ed202a4f5f6cb51350febacc822e5d293069b25521c48a5"
+    },
+    {
+      "Date": "2026-12-07",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261208.parquet",
+      "ArchiveSHA256": "c2dcf6aec3d72269eef91f51c3a26ffe20204b32befe44f47e5d0dc14ff6ae01",
+      "RawSHA": "ea99479ad3c5a9c57aae6262f05739678d6bf5f443c75fc9bfb1842565008b77"
+    },
+    {
+      "Date": "2026-12-08",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261209.parquet",
+      "ArchiveSHA256": "689e4456eb5c0bf244081308047eb98e425d6e6774e12df10bc35f6f6ed0cce6",
+      "RawSHA": "8c45bd11fac12f560ea80920813818e400bf4b1ae1cfedb8b17c4252a46c2641"
+    },
+    {
+      "Date": "2026-12-09",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261210.parquet",
+      "ArchiveSHA256": "ec8c8a38c8067916f95937eb09aa8cf849a83f2118fe6c3eebd33af9502b5bb5",
+      "RawSHA": "9d9aebe2402c273fcc75d65203ff4b7c5a3cf77a1c8c1fc35764188b3b6b43bc"
+    },
+    {
+      "Date": "2026-12-10",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261211.parquet",
+      "ArchiveSHA256": "53ce59960f3cc3a11fd4b4784cff7e937f6601077048c2cbef6c7f9af0b756ad",
+      "RawSHA": "a1bfe34dfa349c934ff78ce2829c5374851862121b900b02b75abc0f6734b782"
+    },
+    {
+      "Date": "2026-12-11",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261212.parquet",
+      "ArchiveSHA256": "9c37c67781ee54466ac3539019ed5d78aa72f4ccbf10ed045d53e3a94e69914f",
+      "RawSHA": "c88c39fe8e0554c0b2ce0c596517a31b535d4186fbcce52871dec34ddb8c5b0d"
+    },
+    {
+      "Date": "2026-12-15",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261216.parquet",
+      "ArchiveSHA256": "946de9027f894b5487294182490e120b2c60565e4d01ede7fd6ea81c5dbae7d7",
+      "RawSHA": "0670d23ca62f8369241556eb90143c32c08388c1e02e3b274ad286a143e62d71"
+    },
+    {
+      "Date": "2026-12-16",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261217.parquet",
+      "ArchiveSHA256": "2df0ad5acedec2db4531eb4b9e83badac25bc3541575e2b7c31c1675b87ea31f",
+      "RawSHA": "14bb38c88e8a65f989537f80c7ee3021752a1c6edc134e7e6adf94d8e09e551f"
+    },
+    {
+      "Date": "2026-12-17",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261218.parquet",
+      "ArchiveSHA256": "d87c076ff153ea7656043188f594346b42e378093507a3f7f3041a56f53758b4",
+      "RawSHA": "7bfc5a3b155cabebd66e5da1ae90725bd5fa848bc772e3347800851086e1c948"
+    },
+    {
+      "Date": "2026-12-18",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261222.parquet",
+      "ArchiveSHA256": "1b58bffcaf4b51e933096427d004be818ea442c496a36c4805de4201eec3d988",
+      "RawSHA": "98762e3ab8846b15038f8cf17d3afc279ed9234686f12b3f7bef586dbc12e0fe"
+    },
+    {
+      "Date": "2026-12-21",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/0d8d6ded525a1d575cbcd1d3ce596ab6039e6cc7/data/taifex/TimeAndSalesData/2026/20261223.parquet",
+      "ArchiveSHA256": "dffe78dd5bae51129579eccedc5dab1eb6de97e71b71ce4f590eb65448a26aca",
+      "RawSHA": "54aee27335d49e8827f03218756e74b48718f73b5002f461e647f57317a2782e"
+    },
+    {
+      "Date": "2026-12-22",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261223.parquet",
+      "ArchiveSHA256": "40613f8218272900bb3ef854f3cdbc2aa1177323a8816f6c8c5f2a7886c43e78",
+      "RawSHA": "7b83e50b6ead80de337c38f9d44bc1468cbb12862c0af61247bebc374212ad33"
+    },
+    {
+      "Date": "2026-12-23",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261224.parquet",
+      "ArchiveSHA256": "762405114ea235634075cff23a5c2c898c753a60ff7b9dfa6e02fb283b9d6f41",
+      "RawSHA": "ca0037a17c19d0b3c7dcc525d24a04594b1b79d6ab144a606902e35d5d59f878"
+    },
+    {
+      "Date": "2026-12-24",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261225.parquet",
+      "ArchiveSHA256": "35f6644ec591e11cdb87855b25f9aa5fa4b55fc35134f4cee9e40af2f19ecf67",
+      "RawSHA": "4215b8588ce82c464a0c33b5302220ed222ad434376312c48b6b3495a2ea1655"
+    }
+  ]
+}
