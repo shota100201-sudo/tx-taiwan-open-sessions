@@ -6,6 +6,12 @@
   "Transform": "OpenAPI TX 單式九欄，按交易日還原，去除空白及缺值占位符，保留逐筆順序。RawSHA 為轉檔後每日 TX 單式 CSV 的 SHA-256。",
   "Items": [
     {
+      "Date": "2026-11-30",
+      "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261201.parquet",
+      "ArchiveSHA256": "b183fe1fccae75c2f8812ad19de04c0024af6f8b9c7a4ada43a6269593e51275",
+      "RawSHA": "aa682b957028dc0199bdb5afedb8f489a05e9af193b2daa6cf22a881bb767232"
+    },
+    {
       "Date": "2026-12-01",
       "Source": "https://raw.githubusercontent.com/dj8111/taiwan-stock-datalake/5c719a2286302c6bb8e3010b6223de7cdb993eb8/data/taifex/TimeAndSalesData/2026/20261202.parquet",
       "ArchiveSHA256": "b9c7966accad91eddda55f50352a77ece4e5198392640bebb99d9147c7aaec54",
